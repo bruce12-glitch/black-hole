@@ -1,0 +1,6 @@
+{
+  "name": "Eventide Reach",
+  "description": "A playable real-time 3D sci-fi space exploration world set inside a living solar system orbiting the edge of a supermassive black hole, with Genie 4 Live World integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
